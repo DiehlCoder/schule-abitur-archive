@@ -1,0 +1,26 @@
+# Betriebssystem & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Office-Temporärdateien & Exporte
+~$*
+*.tmp
+*.bak
+
+# Python / Jupyter / Code
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Große Medien / Rohdaten (bei Bedarf entfernen)
+*.mp4
+*.mov
+*.mkv
+*.iso
+*.zip
